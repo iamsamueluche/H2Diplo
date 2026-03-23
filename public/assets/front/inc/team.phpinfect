@@ -1,0 +1,99 @@
+<section class="section-team" id="section-team">
+<div class="container team center">
+        <div class="row">
+          <div class="col-md-10 col-md-offset-1 center m-b-30">
+            <h3>Our Team</h3>
+          </div>
+          <div class="col-sm-6">
+            <div class="member-team animated grayscale-animate" data-animation="fadeIn" data-animation-delay="300">
+              <div class="row">
+                <div class="col-xs-6">
+                  <img src="images/people/1.jpg" class="img-responsive" alt="team 1">
+                </div>
+                <div class="col-xs-6 text-left">
+                  <h4>Kay Garland</h4>
+                  <p class="c-primary">Lead Designer</p>
+                  <p class="team-description">Quo cognito Constantius ultra mortalem allus tinera conaretur.</p>
+                  <ul class="list-inline">
+                    <li><a href="#"><i class="fa fa-twitter"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-facebook"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-linkedin"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="member-team animated grayscale-animate" data-animation="fadeIn" data-animation-delay="500">
+              <div class="row">
+                <div class="col-xs-6">
+                  <img src="images/people/2.jpg" class="img-responsive" alt="team 2">
+                </div>
+                <div class="col-xs-6 text-left">
+                  <h4>Larry Parker</h4>
+                  <p class="c-primary">Lead Designer</p>
+                  <p class="team-description">Quo cognito Constantius ultra mortalem allus tinera conaretur.</p>
+                  <ul class="list-inline">
+                    <li><a href="#"><i class="fa fa-twitter"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-facebook"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-linkedin"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="member-team animated grayscale-animate" data-animation="fadeIn" data-animation-delay="700">
+              <div class="row">
+                <div class="col-xs-6 text-right">
+                  <h4>Diana Pertersen</h4>
+                  <p class="c-primary">Developer</p>
+                  <p class="team-description">Quo cognito Constantius ultra mortalem allus tinera conaretur.</p>
+                  <ul class="list-inline">
+                    <li><a href="#"><i class="fa fa-twitter"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-facebook"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-linkedin"></i></a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-xs-6">
+                  <img src="images/people/3.jpg" class="img-responsive" alt="team 3">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="member-team animated grayscale-animate" data-animation="fadeIn" data-animation-delay="900">
+              <div class="row">
+                <div class="col-xs-6 text-right">
+                  <h4>Diana Pertersen</h4>
+                  <p class="c-primary">Marketing</p>
+                  <p class="team-description">Quo cognito Constantius ultra mortalem allus tinera conaretur.</p>
+                  <ul class="list-inline">
+                    <li><a href="#"><i class="fa fa-twitter"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-facebook"></i></a>
+                    </li>
+                    <li><a href="#"><i class="fa fa-linkedin"></i></a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-xs-6">
+                  <img src="images/people/4.jpg" class="img-responsive" alt="team 4">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

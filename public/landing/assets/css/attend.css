@@ -1,0 +1,403 @@
+/* Import your existing font */
+@import url("https://fonts.googleapis.com/css?family=Poppins:300,400,400i,500,600,700");
+
+/* Reset and base styles from your existing CSS */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+html {
+  line-height: 1;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #5a5a5a;
+  line-height: 1.5;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #f6fdf5;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #151515;
+  font-weight: 600;
+  line-height: 1.5em;
+  position: relative;
+}
+
+h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #151515;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #92c020;
+}
+
+.title-line {
+  text-align: center;
+  padding-top: 10px;
+}
+
+.title-line:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 56px;
+  height: 3px;
+  background-color: #92c020;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+.slogan {
+  margin: 0 auto 50px;
+  max-width: 815px;
+  text-align: center;
+  color: #5a5a5a;
+}
+
+/* Who Should Attend Section Styles */
+.s-attend {
+  padding: 180px 0;
+  position: relative;
+  background: #f6fdf5;
+}
+
+.title-position {
+  position: absolute;
+  top: 50%;
+  transform: translate(0, -50%) rotate(-90deg);
+  z-index: 4;
+  font-size: 150px;
+  line-height: 108px;
+  color: rgba(0, 0, 0, 0.05);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.title-position-right {
+  right: -262px;
+}
+
+.attend-cover {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.attend-item {
+  width: calc(33.33% - 30px);
+  margin: 15px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  position: relative;
+  height: 400px;
+  perspective: 1000px;
+}
+
+.attend-item-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.attend-item-front,
+.attend-item-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.attend-item-front {
+  background-color: #fff;
+  color: #151515;
+}
+
+.attend-item-back {
+  background: linear-gradient(135deg, #92c020 0%, #77a81a 100%);
+  color: white;
+  transform: rotateY(180deg);
+  text-align: left;
+  overflow-y: auto;
+}
+
+.attend-item:hover .attend-item-inner {
+  transform: rotateY(180deg);
+}
+
+.attend-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(146, 192, 32, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.attend-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: #92c020;
+}
+
+.attend-header {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #151515;
+  font-weight: 600;
+}
+
+.attend-slogan {
+  color: #5a5a5a;
+  position: relative;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.attend-slogan:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 3px;
+  background-color: #92c020;
+}
+
+.attend-item-back h4 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: white;
+  font-weight: 600;
+}
+
+.attend-item-back p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.attend-item-back ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.attend-item-back li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.attend-item-back li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.hover-indicator {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  color: #92c020;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.attend-item:hover .hover-indicator {
+  opacity: 0;
+}
+
+/* Animation for card entrance */
+.attend-item {
+  animation: cardEntrance 0.8s ease-out both;
+}
+
+.attend-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.attend-item:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.attend-item:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .attend-item {
+    width: calc(50% - 30px);
+  }
+
+  .title-position {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .attend-item {
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto;
+  }
+
+  .s-attend {
+    padding: 100px 0;
+  }
+}

@@ -1,0 +1,65 @@
+<section class="section-content bg-primary" id="section-join">
+<div class="container p-t-60">
+      <div class="row">
+        <div class="col-md-5 p-t-60 animated" data-animation="fadeInLeft" data-animation-delay="500">
+          <img class="img-responsive" src="images/flat-desk.png" alt="desk">
+        </div>
+        <div class="col-md-7 text-left features-list animated" data-animation="fadeInRight" data-animation-delay="500">
+          <h3 class="center p-b-30">Why join us?</h3>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="media">
+                <div class="pull-left icon" href="#">
+                  <i class="line-icon-rocket c-primary"></i>
+                </div>
+                <div class="media-body">
+                  <h4 class="media-heading c-primary">Huge community</h4>
+                  <p>Ad vertices venerint summos, inter arta tamen et invia nullas acies explicare permissi nec gressus: hoste discursatore rupium.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="media">
+                <div class="pull-left icon" href="#">
+                  <i class="line-icon-folder-alt c-primary"></i>
+                </div>
+                <div class="media-body">
+                  <h4 class="media-heading c-primary">Exclusive content</h4>
+                  <p>Fieri, inquam, Triari, nullo pacto potest, ut non dicas, quid non probes eius. Probarem, quae ille diceret? Perdiscere ludus esset. </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="media">
+                <div class="pull-left icon" href="#">
+                  <i class="line-icon-support c-primary"></i>
+                </div>
+                <div class="media-body">
+                  <h4 class="media-heading c-primary">Hight level support</h4>
+                  <p>Inter has ruinarum varietates a Nisibi quam tuebatur accitus Vrsicinus, cui nos imperiale praeceptum, dispic.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="media">
+                <div class="pull-left icon" href="#">
+                  <i class="line-icon-support c-primary"></i>
+                </div>
+                <div class="media-body">
+                  <h4 class="media-heading c-primary">Hight level support</h4>
+                  <p>Inter has ruinarum varietates a Nisibi quam tuebatur accitus Vrsicinus, cui nos imperiale praeceptum, dispic.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 center p-t-60">
+            <button type="submit" class="fancy-button btn-line large button-white">Join the community Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

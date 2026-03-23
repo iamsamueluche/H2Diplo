@@ -1,0 +1,173 @@
+.top-bar{
+    height: auto;
+    padding: 10px 0px;
+}
+.img-bar{
+    height: 150px;
+    justify-content: center;
+    display: flex;
+}
+.img-bar img{
+    object-fit: cover;
+    object-position: center;
+    height: 88%;
+    margin-top: 5px;
+}
+.top-bar-links{
+    padding: 10px;
+    background: green
+}
+.responsive-control{
+    padding: 10px;
+    background: green;
+    display: none;
+}
+.responsive-control div{
+    padding: 15px;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+}
+.responsive-control i{
+    color: #fff;
+}
+.fixed-top{
+    position: fixed;
+    top: 0px;
+    z-index: 999;
+}
+.bar-holder{
+    border:solid 1px #fff;
+    display: flex;
+    flex-wrap: wrap;
+}
+.bar-holder a{
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+}
+.bar-holder .link-box{
+    padding: 10px 10px;
+    font-family: open sans;
+    text-transform: uppercase;
+    font-size: 14.5px;
+    transition: all .3s ease;
+    position: relative;
+}
+.bar-holder .link-box:hover{
+    background: rgb(120, 205, 50);
+}
+.bar-holder .link-box.active{
+    background: rgb(120, 205, 50);
+}
+.nies-dropdown{
+    position: absolute;
+    top: 42px;
+    font-size: 13px;
+    min-width: 180px;
+    text-align: center;
+    left: 0px;
+    display: none;
+    height: auto;
+    border-top: solid 10px green;
+}
+.bar-holder .link-box:hover > .nies-dropdown{
+    display: block;
+}
+.nies-dropdown div{
+    width: 100%;
+    padding: 12px 12px;
+    width: 100%;
+    transition: all .3s ease;
+    background: #52a012;
+}
+.nies-dropdown div:hover{
+    background: #555555;
+    color: #52a012 !important;
+}
+.nav-tabs {
+    border-bottom: 0px solid #dee2e6;
+}
+.nav-link{
+    padding: 10px 50px;
+    border: 0px;
+    transition: .3s ease all;
+}
+.nav-tabs .nav-link {
+    border: 1px solid transparent;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background: #258153;
+    margin-left: 20px;
+    color: #fff;
+}
+.nav-tabs .nav-link.active {
+    border: 1px solid transparent;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background: #fff;
+    margin-left: 20px;
+    box-shadow: 0px 1px 12px 0px rgba(0, 0, 0, 0.137);
+    border: solid 0.5px rgba(0, 128, 0, 0.26);
+    border-bottom: 0px;
+}
+.form-wiz{
+    padding-top: 50px;
+    padding-left: 50px;
+}
+
+/* responsive controls */
+@media only screen and (min-width: 320px) and (max-width: 479px){
+    .nav-link{
+        padding: 10px 15px;
+    }
+    .nav-tabs .nav-link {
+        margin-left: 5px
+    }
+}
+
+@media only screen and (min-width: 479px) and (max-width: 768px){
+    .nav-tabs .nav-link {
+        margin-left: 10px
+    }
+    .img-bar img{
+        object-fit: cover;
+        object-position: center;
+        height: 40%;
+        margin-top: 30px;
+    }
+    .top-bar-links{
+        display: none;
+    }
+    .responsive-control{
+        display: block;
+        cursor: pointer;
+    }
+    .bar-holder{
+        border:solid 1px #fff;
+        display: block;
+    }
+    .bar-holder a{
+        text-align: center;
+    }
+    .nav-link{
+        padding: 10px 15px;
+        font-size: 13px;
+        margin-top: 5px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px){
+    .nav-tabs .nav-link {
+        margin-left: 10px
+    }
+    .nav-link{
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+}
+
+@media only screen and (min-width: 991px) and (max-width: 1200px){
+
+}

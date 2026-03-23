@@ -1,0 +1,79 @@
+* {
+    font-size: 1em;
+    padding: 0;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    }
+    
+    h1 {
+    text-align: center;
+    font-size: 5rem;
+    }
+    
+    form {
+    width: 70%;
+    margin: 0 auto;
+    }
+    
+    .box {
+    padding: 0.7rem;
+    }
+    
+    label {
+    display: inline;
+    }
+    
+    input {
+    display: inline-block;
+    width: 100%;
+    padding: 0.6rem;
+    }
+    
+    .help{
+      margin: 2rem;
+      
+    }
+
+    .select-control{
+        padding: 0.7rem;
+    }
+
+
+    
+
+
+    @media all and (min-width: 35rem) and (max-width: 60rem) {
+    .box {
+    float: left;
+    width: 50%;
+    }
+    
+    label {
+    display: block;
+    }
+    }
+    
+    @media all and (min-width:60rem) {
+    label {
+    display: inline;
+    width: 90px;
+    float: left;
+    }
+    
+    .box {
+    width: 50%;
+    float: left;
+    }
+    
+    input {
+    width: 50%;
+    }
+    
+    #masthead {
+    padding-top: 50px;
+    }
+
+
+    }

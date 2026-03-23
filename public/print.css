@@ -1,0 +1,65 @@
+header, footer, aside, nav, form, iframe, .menu, .hero, .adslot {
+    display: none;
+}
+article {
+    column-width: 17em;
+    column-gap: 3em;
+}
+* {
+    background-image: none !important;
+}
+
+img, svg {
+    display: none !important;
+}
+
+img.print, svg.print {
+    display: block;
+    max-width: 100%;
+}
+
+img.dark {
+    filter: invert(100%) hue-rotate(180deg) brightness(120%) contrast(150%);
+}
+
+a::after {
+    content: " (" attr(href) ")";
+}
+
+main::after {
+    content: "Copyright oracode.com";
+    display: block;
+    text-align: center;
+}
+.print {
+    display: none;
+}
+
+@media print {
+    .print {
+        display: block;
+    }
+}
+
+h1 {
+    break-before: always;
+}
+table, img, svg {
+    break-inside: avoid;
+}
+
+@page {
+    margin: 2cm;
+}
+
+@page :first {
+    margin-top: 6cm;
+}
+
+@page :left {
+    margin-right: 4cm;
+}
+
+@page :right {
+    margin-left: 4cm;
+}

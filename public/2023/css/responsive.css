@@ -1,0 +1,353 @@
+/* micro small screens responsive code */
+@media only screen and (min-width: 320px) and (max-width: 479px){
+    
+    .i_have_a_code h6{
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .i_have_a_code{
+        padding: 5px 15px;
+        margin-top: 10px;
+    }
+    
+    /* menu responsive */
+    .banner-split{
+        display: flex;
+        justify-content: center;
+    }
+    .logo-nies{
+        height: 50px;
+        padding-left: 5px;
+    }
+    .nies-txt{
+        font-weight: bold;
+        font-size: 12px;
+        margin-top: 10px;
+    }
+    .state-house,.abj,.event-date{
+        font-size: 10px;
+    }
+    .state-house{
+        margin-top: 10px;
+    }
+    .centralize-menu-box{
+        display: flex;
+        justify-content: center;
+    }
+    .converners{
+        max-width: 150px;
+    }
+    .converners h5{
+        font-size: 8px;
+    }
+    .converners h6{
+        font-size: 6px;
+    }
+    .converners img{
+        height: 40px;
+    }
+    .half-width{
+        width: 50% !important;
+        padding-top: 20px;
+    }
+    /* menu responsive */
+
+    .rightNav {
+        right: -20px;
+        padding: 3px 5px;
+        font-size: 13px;
+    }
+    .packages-box{
+        padding: 100px 30px;
+    }
+    .ticket-box{
+        margin-bottom: 30px;
+    }
+    .social-accounts{
+        order: 0;
+    }
+    .links-parent{
+        order: 1;
+    }
+    .top-banner-image{
+        width: 100%;
+        height: 40px;
+    }
+    
+    .first-main-txt{
+        font-size: 23px;
+    }
+    .second-main-txt{
+        font-size: 18px;
+    }
+    .third-main-txt{
+        font-size: 15px;
+    }
+    .social-box{
+        border-left: 0px;
+        justify-content: center;
+    }
+    
+    div.scrollable-menu a{
+        padding: 14px 10px;
+        margin-top: 17px;
+        font-size: 13px;
+    }
+    .link-class{
+        padding: 14px 10px;
+    }
+    
+    .main-image-txt{
+        font-size: 40px;
+    }
+    
+    .main-image-txt::before{
+        top: -40px;
+        height: 40px;
+        width: 30px;
+    }
+    .pass-box{
+        min-height: 50px;
+    }
+    .pass-parent-tab{
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+    }
+    .nav-pills .nav-link.active::after{
+        display: none;
+    }
+    .nav-pills .nav-link{
+        margin-top: 0px;
+    }
+    
+    .purchase-box{
+        padding: 10px 20px;
+    }
+    .img-producer{
+        margin-left: 30px;
+        margin-top: -20px;
+    }
+}
+@media only screen and (min-width: 479px) and (max-width: 768px){
+    
+    .i_have_a_code h6{
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .i_have_a_code{
+        padding: 5px 15px;
+        margin-top: 10px;
+    }
+
+    /* menu responsive */
+    .banner-split{
+        display: flex;
+        justify-content: center;
+    }
+    .logo-nies{
+        height: 50px;
+        padding-left: 5px;
+    }
+    .nies-txt{
+        font-weight: bold;
+        font-size: 12px;
+        margin-top: 10px;
+    }
+    .state-house,.abj,.event-date{
+        font-size: 10px;
+    }
+    .state-house{
+        margin-top: 10px;
+    }
+    .centralize-menu-box{
+        display: flex;
+        justify-content: center;
+    }
+    .converners{
+        max-width: 150px;
+    }
+    .converners h5{
+        font-size: 8px;
+    }
+    .converners h6{
+        font-size: 6px;
+    }
+    .converners img{
+        height: 40px;
+    }
+    .half-width{
+        width: 50% !important;
+        padding-top: 20px;
+    }
+    /* menu responsive */
+    
+    .rightNav {
+        right: -20px;
+        padding: 3px 5px;
+    }
+    .social-accounts{
+        order: 0;
+    }
+    .ticket-box{
+        margin-bottom: 30px;
+    }
+    .links-parent{
+        order: 1;
+    }
+    .top-banner-image{
+        width: 100%;
+        height: 40px;
+    }
+    
+    .first-main-txt{
+        font-size: 23px;
+    }
+    .second-main-txt{
+        font-size: 18px;
+    }
+    .third-main-txt{
+        font-size: 15px;
+    }
+    .social-box{
+        border-left: 0px;
+        justify-content: center;
+    }
+    
+    div.scrollable-menu a{
+        padding: 14px 10px;
+        margin-top: 17px;
+        font-size: 13px;
+    }
+    .link-class{
+        padding: 14px 10px;
+    }
+    
+    .main-image-txt{
+        font-size: 50px;
+    }
+    
+    .main-image-txt::before{
+        top: -40px;
+        height: 40px;
+        width: 30px;
+    }
+    .pass-box{
+        min-height: 50px;
+    }
+    .pass-parent-tab{
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+    }
+    .nav-pills .nav-link.active::after{
+        display: none;
+    }
+    .nav-pills .nav-link{
+        margin-top: 0px;
+    }
+    
+    .purchase-box{
+        padding: 20px 40px;
+    }
+    .img-producer{
+        margin-left: 30px;
+        margin-top: -20px;
+    }
+}
+/* laptop responsive screen responsive code*/
+@media only screen and (min-width: 768px) and (max-width: 991px){
+     
+    .i_have_a_code h6{
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .i_have_a_code{
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+
+    .rightNav {
+        right: -20px;
+        padding: 3px 5px;
+    }
+    .social-accounts{
+        order: 0;
+    }
+    .ticket-box{
+        margin-bottom: 30px;
+    }
+    .links-parent{
+        order: 1;
+    }
+    .top-banner-image{
+        width: 100%;
+        height: 60px;
+    }
+    
+    .first-main-txt{
+        font-size: 23px;
+    }
+    .second-main-txt{
+        font-size: 18px;
+    }
+    .third-main-txt{
+        font-size: 15px;
+    }
+    .social-box{
+        border-left: 0px;
+        justify-content: center;
+    }
+    
+    div.scrollable-menu a{
+        padding: 14px 10px;
+        margin-top: 17px;
+        font-size: 13px;
+    }
+    .link-class{
+        padding: 14px 10px;
+    }
+    
+    .main-image-txt{
+        font-size: 50px;
+    }
+    
+    .main-image-txt::before{
+        top: -40px;
+        height: 40px;
+        width: 30px;
+    }
+    .pass-box{
+        min-height: 50px;
+    }
+    .pass-parent-tab{
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+    }
+    .nav-pills .nav-link.active::after{
+        display: none;
+    }
+    .nav-pills .nav-link{
+        margin-top: 0px;
+    }
+    
+    .purchase-box{
+        padding: 20px 40px;
+    }
+    .img-producer{
+        margin-left: 30px;
+        margin-top: -20px;
+    }
+}
+/* large laptop screen responsive code */
+@media only screen and (min-width: 991px) and (max-width: 1200px){
+    .i_have_a_code h6{
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .i_have_a_code{
+        padding: 5px 15px;
+        margin-top: 10px;
+    }
+}

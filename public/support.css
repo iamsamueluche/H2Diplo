@@ -1,0 +1,35 @@
+.first-slant{
+    height: 100%;
+    width: 150%;
+    margin-left: -50px;
+    transform: rotate(-20deg);
+    background: #cc0a7b;
+    margin-top: 80px;
+    position: absolute
+}
+.second-slant{
+    height: 100%;
+    width: 150%;
+    margin-left: -50px;
+    transform: rotate(-23deg);
+    background: #791a59;
+    margin-top: 90px;
+    position: absolute
+}
+.third-slant{
+    height: 100%;
+    width: 150%;
+    margin-left: -50px;
+    transform: rotate(-28deg);
+    background: #b84e95;
+    margin-top: 110px;
+    position: absolute
+}
+.four-slant{
+    height: 100%;
+    width: 150%;
+    margin-left: -50px;
+    transform: rotate(-34deg);
+    background: #e492d2;
+    margin-top: 140px;
+    position: absolute

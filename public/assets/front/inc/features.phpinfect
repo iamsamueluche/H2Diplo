@@ -1,0 +1,18 @@
+<section class="section-content bg-primary p-b-110" id="features">
+<div class="container">
+        <h3 class="text-center p-t-60">Go with us in to next adventure</h3>
+        <div class="row">
+          <div class="col-md-4 p-t-60 m-t-30">
+            <p class="f-600 uppercase">Go to the sky</p>
+            <p>Iis igitur est difficilius satis facere, qui se Latina scripta dicunt contemnere. in quibus hoc primum est in quo admirer, cur in gravissimis rebus non delectet eos sermo patrius, cum idem fabellas Latinas ad verbum e Graecis expressas non inviti legant.</p>
+          </div>
+          <div class="col-md-4 animated" data-animation="fadeInUp" data-animation-delay="400">
+            <img src="images/baloon.png" alt="have money" class="img-responsive img-feature">
+          </div>
+          <div class="col-md-4 p-t-60 m-t-30">
+            <p class="f-600 uppercase">Speed up your work</p>
+            <p>Quaestione igitur per multiplices dilatata fortunas cum ambigerentur quaedam, non nulla levius actitata constaret, post multorum clades Apollinares ambo pater et filius in exilium acti comae multiplices dilatata fortunas primum est in quo admirer.</p>
+          </div>
+        </div>
+      </div>
+    </section>

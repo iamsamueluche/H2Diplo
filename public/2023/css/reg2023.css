@@ -1,0 +1,374 @@
+body{
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: 200;
+}
+.unselectable-txt{
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: -moz-none;
+    -o-user-select: none;
+    user-select: none;
+}
+.top-banner{
+    background: #fff;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.banner-split{
+    display: flex;
+    justify-content: flex-end;
+}
+.logo-nies{
+    height: 100px;
+    padding-left: 15px;
+}
+.nies-txt{
+    margin-left: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 21px;
+    font-family: century gothic;
+    margin-top: 20px;
+    text-align: center;
+}
+.state-house,.abj,.event-date{
+    font-weight: bold;
+    font-family: century gothic;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: -7px;
+}
+.state-house{
+    color: #0d912e;
+}
+.centralize-menu-box{
+    display: flex;
+    justify-content: center;
+}
+.converners{
+    max-width: 150px;
+}
+.converners h5{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: century gothic;
+    font-size: 10px;
+    text-align: center;
+    margin-bottom: 2px;
+}
+.converners h6{
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: century gothic;
+    font-size: 8px;
+    text-align: center;
+    margin-top: 4px;
+}
+.converners img{
+    height: 80px;
+}
+.top-banner-image{
+    width: 100%;
+    height: 150px;
+}
+.menu-links{
+    background: #0d912e;
+    min-height: 80px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.cl-neutral{
+    color: #525252
+}
+/* scrollable-menu slide menu */
+div.scrollable-menu {
+    min-height: 80px;
+    padding-top: 24px;}
+
+div.scrollable-menu a, .link-class {
+    color: white;
+    text-align: center;
+    padding: 15px 5px;
+    text-decoration: none;
+    transition: all .3s ease;
+    font-family: 'Gantari' !important;
+    font-size: 15px;
+    transition: all .3s ease;
+    text-transform: uppercase;
+}
+
+div.scrollable-menu a:hover, .link-class:hover {
+    font-weight: lighter;
+    color: #d3a525 !important;
+    text-decoration: none !important;
+}
+.link-class i{
+    font-size: 15px;
+    color: #fff;
+    margin-left: 10px;
+    margin-right: 10px;
+    transition: all .3s ease;
+}
+.link-class i:hover{
+    color: #d3a525;
+}
+/* end slideable wrapper */
+.i_have_a_code{
+    background: #0d912e;
+    text-decoration: none !important;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: bold;
+    font-family: 'Gantari';
+    box-shadow: -1px 1px 16px 0px rgba(0, 0, 0, 0.541);
+    padding: 10px 35px;
+    text-align: center;
+    transition: all .3s ease;
+    display: flex;
+    margin-top: 5px;
+    max-width: 160px;
+    margin-right: 20px;
+}
+.social-box .link-class{
+    padding: 0px;
+    margin-top: 20px;
+}
+.social-box .link-class i{
+    font-size: 25px;
+}
+.i_have_a_code:hover{
+    color: #d3a525;
+}
+/* image main display */
+.img-display-holder{
+    height: 350px;
+    position: relative;
+}
+.overlay-img-display{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background: rgba(65, 65, 65, 0.603);
+    padding: 100px 50px;
+}
+.main-image-txt{
+    text-transform: uppercase;
+    font-family: 'Gantari' !important;
+    font-weight: bold;
+    font-size: 60px;
+    color: #fff;
+    position: relative;
+}
+.main-image-txt::before{
+    content: '';
+    position: absolute;
+    top: -50px;
+    height: 50px;
+    width: 40px;
+    background: #4eb84e;
+}
+/* packages section */
+.packages-box{
+    padding: 100px 100px
+}
+.first-main-txt{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 36px;
+    text-align: center;
+    font-family: 'Yanone Kaffeesatz';
+}
+.second-main-txt{
+    text-transform: uppercase;
+    font-size: 26px;
+    text-align: center;
+    font-family: 'Yanone Kaffeesatz';
+    margin-top: -10px;
+}
+.third-main-txt{
+    font-size: 21px;
+    text-align: center;
+    font-family: 'Yanone Kaffeesatz';
+    margin-top: -10px;
+    font-weight: bold;
+}
+.nav-pills .nav-link{
+    border-radius: 0px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 5px;
+    font-size: 17px;
+    transition: all .3s ease;
+    font-family: 'Gantari' !important;
+    font-weight: bold;
+    background: #4eb84e;
+    color: #f0f0f0;
+}
+.pass-box{
+    background: #d4d4d4;
+    min-height: 400px;
+    padding: 0px;
+}
+.purchase-box{
+    background: #f1f1f1;
+    min-height: 500px;
+    padding: 20px 60px;
+}
+.nav-pills .nav-link.active{
+    background: #d4d4d4;
+    color: grey;
+    position: relative;
+    font-weight: bold;
+}
+.nav-pills .nav-link.active::after{
+    content: "";
+    border-color: #6b6b6b transparent transparent transparent;
+    border-style: solid;
+    border-width: 10px;
+    width: 0;
+    height: 0;
+    position: absolute;
+    right: -20px;
+    z-index: 99;
+    transform: rotate(-90deg);
+}
+.purchase-title{
+    text-transform: uppercase;
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: bold;
+    color: #525252;
+}
+.purchase-title-one{
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: bold;
+    color: #c22f2f;
+    font-size: 20px;
+}
+.about-package{
+    display: flex;
+}
+.about-package i{
+    color: #4eb84e;
+    margin-top: 3px;
+}
+
+.package-txt{
+    margin-left: 12px;
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: 900;
+    font-size: 23px;
+    color: #525252;
+    text-transform: uppercase;
+}
+.package-txt2{
+    margin-left: 12px;
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: 900;
+    font-size: 25px;
+    color: #525252;
+}
+.purchase-action{
+    background: #4eb84e;
+    padding: 10px 35px;
+    font-family: 'Gantari';
+    font-weight: bold;
+    text-decoration: none !important;
+    color: #ececec;
+    transition: all .3s ease;
+    margin-bottom: 50px;
+}
+.purchase-action:hover{
+    background: #ececec;
+    color: #17720b;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.3);
+}
+/* purchase offer boxes */
+.ticket-box{
+    border: solid 2px #a7a6a6;
+    padding: 8px;
+    min-height: 250px;
+}
+.ticket-main-txt{
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 30px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+.ticket-sub-txt{
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+.ticket-date-txt{
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+.ticket-amount-txt{
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+/* footer section */
+.address-parent{
+    padding: 30px 60px;
+    background: #409c5f;
+    color: #fff !important;
+}
+.address-footer{
+    margin-top: 40px !important;
+}
+.address-footer h2{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 24px;
+}
+.address-footer h4{
+    font-size: 19px;
+}
+.social-footer a{
+    color: #fff;
+    font-size: 20px;
+    margin-right: 15px;
+}
+.img-producer{
+    width: 100px;
+}
+.map-frame iframe{
+    height: 350px;
+    width: 100%;
+}
+.venue-presenter{
+    background: #6ccc8c;
+    color: #fff !important;
+}
+.text-map h3{
+    font-family: 'Yanone Kaffeesatz';
+    font-weight: bold;
+}
+.text-map h4{
+    font-family: 'Gantari';
+    font-weight: bold;
+    font-size: 17px;
+}
+.privacy-policy{
+    padding: 30px;
+    background: #358650;
+}
+.privacy-policy h4{
+    color: #fff !important;
+    font-size: 16px;
+}

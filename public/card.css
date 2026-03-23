@@ -1,0 +1,196 @@
+@page { size: auto;  margin: 0mm; }
+body{
+    padding: 0;
+    margin: 0;
+    background: #fff;
+}
+.card-parent{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: auto;
+}
+.card{
+    background: #ebebeb;
+    padding: 30px;
+    overflow: hidden;
+    height: calc(276mm/2);
+    position: relative;
+}
+.flipped-card{
+    background: #ebebeb;
+    padding: 30px;
+    overflow: hidden;
+    height: calc(276mm/2);
+    position: relative;
+    transform: rotate(180deg);
+}
+.img-ctrl{
+    width: 100%;
+    height: 85px;
+    margin-top: -20px;
+}
+.overflow-bg{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.other-contents{
+    z-index: 10;
+    perspective: 8000px;
+}
+.name-holder{
+    display: flex;
+    justify-content: center;
+    margin-top: -10px;
+}
+.name-holder h1{
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+.name-holder .fname{
+    font-family: arial black;
+    margin-top: 15px;
+}
+.name-holder .lname{
+    margin-left: 13px;
+    font-family: sans-serif;
+    font-weight: lighter;
+}
+.title-box{
+    margin-top: 0px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-family: arial;
+    font-weight: lighter;
+    background: #015f01;
+    color: #fff;
+    padding: 8px 5px;
+    text-align: center;
+    margin-top: -18px;
+}
+.shell-title{
+    font-family: arial;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 24px;
+    margin-top: -22px;
+    letter-spacing: -2px;
+}
+.qr-code-box{
+    height: 140px;
+    width: 150px;
+    margin-top: -10px;
+    z-index: 99
+}
+.special-design{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 100%;
+    height: 220px;
+    background: transparent
+}
+
+
+/* .vip {
+    background: #fff;
+    color: black;
+}
+
+.speaker {
+    background: #fff;
+    color: #000;
+}
+
+.delegate {
+    background: green;
+    color: #fff;
+}
+
+.team {
+    background: pink;
+    color: #fff;
+}
+
+.staff {
+    background: #00009e;
+    color: #fff;
+}
+
+.support {
+    background: #ff9bab;
+    color: #fff;
+}
+
+.medical {
+    background: #fff;
+    color: green;
+}
+
+.loc {
+    background: #ff8282;
+    color: #fff;
+}
+
+.vendor {
+    background: yellow;
+    color: #000;
+}
+
+.exhibitor {
+    background: yellow;
+    color: #000;
+}
+
+.media {
+    background: #48362a;
+    color: #fff;
+}
+
+.visitors {
+    background: #000;
+    color: #fff;
+}
+
+.locc {
+    background: #000;
+    color: #fff;
+} */
+
+
+
+.card-type{
+    text-transform: uppercase;
+    font-family: sans-serif;
+    position: absolute;
+    bottom: 35px;
+    right: 20px;
+    color: #fff;
+    font-weight: bold;
+}
+
+
+.btn-print{
+    position: fixed;
+    bottom: 15px;
+    right: 10px;
+    background: #2f829b;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 10px 15px;
+    border: 0px;
+    transition: all .3s ease;
+}
+.btn-print:hover{
+    background: #fff;
+    color: #2f829b;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,.2);
+}

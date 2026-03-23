@@ -1,0 +1,287 @@
+@font-face {
+  font-family: myFirstFont;
+  src: url(2023/fonts/Bison-Bold.ttf);
+}
+@page {
+    size: auto;
+    margin: 0mm;
+}
+.osw{
+    font-family: "Oswald";
+}
+.oxy{
+    font-family: "Oxygen";
+}
+.datefont{
+    font-family: "myFirstFont";
+}
+.jos{
+    font-family: "myFirstFont";
+    font-weight: 700;
+}
+.font2{
+    font-size: 18px;
+    color: #7f7f7f;
+}
+.footer{
+    display: none;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: #ebebeb;
+}
+#body{
+    padding-left: 2px;
+}
+.pass-holder {
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+}
+.card-pass-holder {
+    background: transparent;
+}
+
+.pass-card,
+.pass-card-flipped {
+    width: 100%;
+    height: 50%;
+}
+.pass-card {
+    background: #fff;
+    border: solid 1px #ccc;
+}
+.pass-card-flipped {
+    background: #fff;
+    transform: rotate(180deg);
+    border: solid 1px #ccc;
+}
+
+.logo-divide {
+    /* height: 33%; */
+    height: 27%;
+    width: 100%;
+    margin-top: 60px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 999;
+    position: relative;
+}
+.pass-bold-name {
+    text-transform: capitalize;
+    margin-top: -18px;
+    color: #052508;
+}
+.postall{
+    margin-top: -25px;
+}
+.profile_tag{
+    margin-top: -10px;
+}
+.company-label{
+    margin-bottom: -18px;
+    font-weight: 700;
+    color: #226723;
+    margin-top: -30px;
+    width: 80%;
+    display: block;
+}
+.company-small-name {
+    font-weight: bolder;
+    font-size: 17px;
+    color: #226723;
+    font-weight: 700;
+    width: 80%;
+    display: block;
+}
+.d-flex {
+    display: flex;
+}
+.justify-content-center {
+    justify-content: center;
+}
+.w-100 {
+    width: 100%;
+}
+.qr-code-holder {
+    height: 90px;
+    width: 100px
+}
+.vip-section {
+    padding: 10px 25px;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 25px;
+    margin-left: 0px;
+    height: 75px;
+    padding-top: 20px;
+    font-weight: bold;
+}
+.vip-section.vip {
+    background: #fff;
+    color: black;
+}
+.vip-section.speaker {
+    background: #fff;
+    color: #000;
+}
+.vip-section.delegate {
+    background: green;
+    color: #fff;
+}
+.vip-section.team {
+    background: pink;
+    color: #fff;
+}
+.vip-section.staff {
+    background: #186880;
+    color: #fff;
+}
+.vip-section.support {
+    background: #ff9bab;
+    color: #fff;
+}
+.vip-section.medical {
+    background: #fff;
+    color: green;
+}
+
+.vip-section.loc {
+    background: #ff8282;
+    color: #fff;
+}
+
+.vip-section.vendor {
+    background: yellow;
+    color: #000;
+}
+.vip-section.exhibitor {
+    background: yellow;
+    color: #000;
+}
+
+.vip-section.media {
+    background: #48362a;
+    color: #fff;
+}
+
+.vip-section.ict {
+    background: #893504;
+    color: #fff;
+}
+
+.vip-section.visitors {
+    background: #000;
+    color: #fff;
+}
+.vip-section.locc {
+    background: #000;
+    color: #fff;
+}
+
+
+.btn-print {
+    position: fixed;
+    bottom: 15px;
+    right: 10px;
+    background: #2f829b;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 10px 15px;
+    border: 0px;
+    transition: all .3s ease;
+}
+
+.btn-print:hover {
+    background: #fff;
+    color: #2f829b;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, .2);
+}
+#holder{
+    overflow: hidden;
+    padding: 10px 8px !important;
+    margin-top: 0px !important;
+}
+.extraholder{
+    height: 100%;
+    position: relative;
+    padding: 10px 12px !important;
+    overflow: hidden;
+    margin-top: 0px !important;
+}
+.side-tatoo{
+    height: 96%;
+    position: absolute;
+    top: 0px;
+    right: -1px;
+}
+.dblock{
+    display: block;
+}
+.line-type{
+    height: 5px;
+    width: 70%;
+    margin-top: -15px;
+    margin-bottom: 20px;
+}
+
+
+.line-type.vip {
+    background: #fff;
+}
+.line-type.speaker {
+    background: #fff;
+}
+.line-type.delegate {
+    background: #0ec00e;
+}
+.line-type.team {
+    background: pink;
+}
+.line-type.staff {
+    background: #186880;
+}
+.line-type.support {
+    background: #ff9bab;
+}
+.line-type.medical {
+    background: #fff;
+}
+
+.line-type.loc {
+    background: #ff8282;
+}
+
+.line-type.vendor {
+    background: yellow;
+}
+.line-type.exhibitor {
+    background: yellow;
+}
+
+.line-type.media {
+    background: #48362a;
+}
+
+.line-type.ict {
+    background: #893504;
+}
+
+.line-type.visitors {
+    background: #000;
+}
+.line-type.locc {
+    background: #000;
+}
+.tats{
+    width: 65px;
+    right: 0px;
+}
+.line-type2,.circle-bg{
+    display: none;
+}

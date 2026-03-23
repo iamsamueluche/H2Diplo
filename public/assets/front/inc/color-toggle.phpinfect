@@ -1,0 +1,14 @@
+<div id="color-switcher">
+      <a class="color-toggle"><i class="line-icon-drop"></i></a>
+    </div>
+    <div id="color-chooser">
+      <p>Choose your theme color</p>
+      <div class="clearfix">
+        <div class="color color-default" data-theme="default"></div>
+        <div class="color color-blue" data-theme="blue"></div>
+        <div class="color color-green" data-theme="green"></div>
+        <div class="color color-red" data-theme="red"></div>
+        <div class="color color-orange" data-theme="orange"></div>
+      </div>
+      <div class="close-color">close</div>
+    </div>

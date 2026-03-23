@@ -1,0 +1,27 @@
+<?php 
+$getheader = getheader();
+foreach ($getheader as $value) {}
+?>
+<header class="bg-slider center" id="header">
+<div class="section-overlay"></div>
+      <div class="container top-element">
+        <div class="row">
+          <p class="top-text"><?php echo $value['top'];?></p>
+          <h1 class="welcome"><?php echo $value['welcome'];?></h1>
+          <div class="col-md-8 col-md-offset-2">
+            <p class="intro-message"><?php echo $value['intro'];?></p>
+            <div>
+              <a href="#" class="fancy-button btn-line button-white vertical">
+              Learn more
+              <span class="icon">
+              <i class="line-icon-settings"></i>
+              </span>
+              </a>
+            </div>
+            <div class="go-down">
+              <i class="fa fa-angle-down"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>

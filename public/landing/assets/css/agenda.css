@@ -1,0 +1,263 @@
+/* Day Tabs Styling */
+.day-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+
+.day-tab {
+  background: #f6fdf5;
+  border-radius: 12px;
+  padding: 16px 24px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 
+    inset 0 -4px 8px rgba(146, 192, 32, 0.1),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+  min-width: 160px;
+}
+
+.day-tab::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #92c020, #2ccfbb);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.day-tab.active::before {
+  transform: scaleX(1);
+}
+
+.day-tab.active {
+  background: #fff;
+  border-color: #92c020;
+  box-shadow: 
+    0 8px 20px rgba(146, 192, 32, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transform: translateY(-2px);
+}
+
+.day-name {
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+  color: #151515;
+  margin-bottom: 4px;
+}
+
+.day-date {
+  display: block;
+  font-size: 14px;
+  color: #5a5a5a;
+}
+
+.day-tab:hover:not(.active) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Updated Schedule Items */
+.schedule-cover {
+  display: none;
+  max-width: 970px;
+  margin: 0 auto;
+  padding-top: 8px;
+}
+
+.schedule-cover.active-day {
+  display: block;
+}
+
+.schedule-cover li {
+  border-top: 1px solid #d8d8d8;
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.schedule-cover li:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.schedule-cover li.active {
+  background: #f9fff5;
+  border-left: 4px solid #92c020;
+}
+
+.schedule-header {
+  display: flex;
+  align-items: center;
+  padding: 20px 24px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.schedule-header:hover {
+  background: rgba(146, 192, 32, 0.05);
+}
+
+.speaker-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 16px;
+  flex-shrink: 0;
+  border: 3px solid #f0f7e5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.speaker-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.schedule-time {
+  width: 18%;
+  text-align: center;
+  color: #92c020;
+  font-weight: 600;
+  font-size: 16px;
+  background: rgba(146, 192, 32, 0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-right: 20px;
+}
+
+.schedule-title {
+  flex: 1;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #225374;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.schedule-header i {
+  color: #2ccfbb;
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.schedule-cover li.active .schedule-header i {
+  transform: rotate(-90deg);
+}
+
+.schedule-content {
+  padding: 0 24px 24px 90px;
+  display: none;
+}
+
+.schedule-cover li.active .schedule-content {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.schedule-content .title {
+  margin: 0 0 15px;
+  color: #151515;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.schedule-content p {
+  color: #5a5a5a;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.speaker-info {
+  display: flex;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #eaeaea;
+}
+
+.speaker-name {
+  font-weight: 600;
+  color: #151515;
+  margin-right: 12px;
+}
+
+.speaker-role {
+  color: #92c020;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .day-tabs {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .day-tab {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .schedule-header {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+  
+  .schedule-time {
+    width: auto;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    order: 2;
+  }
+  
+  .schedule-title {
+    order: 3;
+    width: 100%;
+    margin-top: 12px;
+  }
+  
+  .speaker-img {
+    order: 1;
+    margin-right: 12px;
+  }
+  
+  .schedule-header i {
+    order: 4;
+    margin-left: auto;
+  }
+  
+  .schedule-content {
+    padding: 0 16px 16px 16px;
+  }
+  
+  .speaker-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .speaker-role {
+    margin-top: 4px;
+  }
+}

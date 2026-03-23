@@ -1,0 +1,22 @@
+<?php 
+$gethead = gethead();
+foreach ($gethead as $value) {}
+?>
+    <title><?php echo $value['titletag'];?></title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="css/fancy-buttons.min.css" />
+    <!-- Google Fonts -->
+    <link href='http://fonts.googleapis.com/css?family=Raleway:300,400,600,800' rel='stylesheet' type='text/css'>
+    <link href='http://fonts.googleapis.com/css?family=Open+Sans:100,300,400,600,700' rel='stylesheet' type='text/css'>
+    <!-- Other CSS files -->
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <link rel="stylesheet" href="js/magnific/magnific-popup.min.css">
+    <!-- Main Stylesheets -->
+    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="css/ui.min.css" />
+    <!-- Color Scheme, 5 colors are available: default, blue, red, orange and green  -->
+    <link rel="stylesheet" id="theme-color" href="css/themes/<?php echo $value['css'];?>" />
